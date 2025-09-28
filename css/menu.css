@@ -1,0 +1,390 @@
+/* Importing Google fonts*/
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+*{
+    margin: 0;
+    padding: 0 ;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+/* main use of css var*/
+:root{
+    /*colors*/
+    --white-color:#fff;
+    --dark-color:#252525;
+    --primary-color:#7f5e48;
+    --secondary-color:#cc7842;
+    --light-pink-color:#faf4f5;
+    --medium-gray-color:#ccc;
+
+    /* Font size*/
+    --font-size-s:0.9rem;
+    --font-size-n:1rem;
+    --font-size-m:1.12rem;
+    --font-size-l:1.5rem;
+    --font-size-xl:2rem;
+    --font-size-xxl:2.3rem;
+
+    /* Font weight*/
+    --font-weight-normal:400;
+    --font-weight-medium:500;
+    --font-weight-semibold:600;
+    --font-weight-bold:700;
+
+    /* Font radius*/
+    --border-radius-s:8px;
+    --border-radius-m:30px;
+    --border-radius-circle:50%;
+
+    /* Site max width*/
+    --site-max-width:1300px
+}
+html{
+    scroll-behavior: smooth;
+}
+
+/* Styling Index*/
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+button{
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+
+img{
+    width:100% ;
+}
+
+
+/* Category Section */
+/* Category Section */
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.category {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+}
+
+.category img {
+    width: 80px;
+    height: 80px;
+    border-radius: 15px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Animation when hovering over an image */
+.category img {
+    transition: transform 0.3s ease-in-out;
+}
+
+.category img:hover {
+    transform: scale(1.1);  /* Slight zoom effect */
+}
+
+/* Animation when an image is clicked */
+.category img:active {
+    transform: scale(1.2);  /* Zoom in */
+    transition: transform 0.3s ease-in-out;
+}
+
+.category p {
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+section {
+    display: block;
+    padding: 0;
+    margin-top: 0;
+    position: static;
+    border-top: 2px solid #ccc;
+}
+
+.boissons {
+    padding: 20px; 
+    margin: 0; 
+  }
+  
+#expresso_section {
+    padding: 20px;
+    margin: 0; 
+  }
+  
+#classiques {
+    padding: 20px;
+    margin: 0; 
+  }
+  
+#specialites {
+    padding: 20px;
+    margin: 0;
+  }
+#fruites {
+      padding: 20px;
+      margin: 0;
+  }
+/* Active category with red underline */
+.category.active .underline {
+    width: 15px;
+    height: 3px;
+    background-color: rgb(244, 244, 244);
+    position: absolute;
+    bottom: -5px;
+}
+a {
+    text-decoration: none;  
+    color: inherit;         
+}
+/* Information Box */
+.info-box {
+    margin: 30px auto;
+    width: 60%;
+    padding: 10px;
+    border: 2px solid green;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.leaf {
+    font-size: 18px;
+    color: green;
+}
+.titlee {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 30px 0;
+    text-transform: uppercase;
+    position: relative;
+    display: inline-block;
+}
+.titlee::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 2px;
+    background-color: #c49a6c;
+    margin: 8px auto 0;
+}
+.grid-container {
+    display: flex;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+/*items products*/
+.item {
+    background: white;
+    padding: 10px;
+    border-radius: 15px;
+    width: 250px;
+    height: 100%;
+    flex-direction:column ;
+    transition: transform 0.3s ease-in-out;
+}
+.item:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.image-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.image-container img {
+    width: 100%;
+    border-radius: 15px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.image-container:hover img {
+    transform: scale(1.1);
+}
+
+.arrow {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: white;
+    color: black;
+    padding: 8px;
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.image-container:hover .arrow {
+    background: #c49a6c;
+    color: white;
+}
+
+.name {
+    font-weight: bold;
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.desc {
+    font-size: 14px;
+    color: #666;
+}
+
+.price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #c49a6c;
+}
+.acheter{
+    background-color: #c49a6c;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 15px;
+    margin-top: auto;/*push button to the button */
+    display: inline-block;
+    transition: background 0.3s ease;
+    
+}
+.acheter:hover {
+    background-color: #a8744b;
+}
+
+/*carousel*/
+
+.carousel-inner {
+    width: 100%;
+    height: 100%;
+    display: flex; /* Make it a flex container for sliding effect */
+    
+    transition: transform 0.5s ease; /* Smooth transition for sliding */
+}
+.carousel {
+    width: 100%;
+    height: 600px; /* Fixed height for the carousel */
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* Ensure no overflow */
+   position: relative; /* For positioning inner elements */
+}
+.carousel-item {
+    flex: 0 0 100%; /* Each item takes full width */
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensure the image covers the entire area */
+}
+
+.carousell {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.carousel-trackk{
+    display: flex;
+    animation: scroll 10s linear infinite;
+    width: 100%;
+}
+.carousel-itemm {
+    min-width: 250px;
+    margin: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+.carousel-itemm img {
+    width: 100%;
+    height: 350px;
+    display: inline;
+    border-radius: 10px;
+}
+.carousel-itemm .text {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: rgb(153, 152, 152);
+    font-weight: bold;
+    gap: 50px ;
+    padding: 5px 20px;
+    border-radius: 5px;
+}
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+
+  /* Responsive Design */
+  @media (max-width: 768px) {
+   
+    .container {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .categories {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .category img {
+        width: 60px;
+        height: 60px;
+    }
+
+   
+
+    .grid-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .item {
+        width: 100%;
+    }
+
+    .carousel {
+        height: 300px; /* Adjust height for smaller screens */
+    }
+
+    .carousel-item {
+        height: 100%;
+    }
+
+    .info-box {
+        width: 90%;
+    }
+    .contact-form {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+    .contact-section .section-title{
+        text-align: center;
+}
+}
